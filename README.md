@@ -1,5 +1,8 @@
 # Rick and Morty Dashboard
 
+**Aluno:** Victor Daniel Bezerra Da Silva
+**Matrícula:** 01821043
+
 ## Descrição e objetivo
 
 Aplicação frontend que consome a [Rick and Morty API](https://rickandmortyapi.com/) e exibe duas telas:
@@ -29,7 +32,7 @@ Windows 10/11, macOS e Linux.
 
 1. Clone o repositório:
    ```bash
-   git clone 
+   git clone https://github.com/victordn620/dashboard-rick-and-morty
    ```
 2. Entre na pasta do projeto:
    ```bash
