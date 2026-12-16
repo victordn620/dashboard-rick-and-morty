@@ -1,8 +1,5 @@
 # Rick and Morty Dashboard
 
-**Aluno:** Victor Daniel Bezerra Da Silva
-**Matrícula:** 01821043
-
 ## Descrição e objetivo
 
 Aplicação frontend que consome a [Rick and Morty API](https://rickandmortyapi.com/) e exibe duas telas:
